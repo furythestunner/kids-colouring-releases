@@ -14,6 +14,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.7.0",
+          "buildVersion": "29",
+          "date": "2026-12-13",
+          "localizedDescription": "Vastagság gomb a rajzeszközök alatt. Pontösszekötő: legfeljebb 40 pont, az 1-es a kezdőpont. A téma kulcs megmarad újratelepítés után.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.7.0-29/Szinezo-0.7.0-29.ipa",
+          "size": 2074083,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.6.1",
           "buildVersion": "27",
           "date": "2026-12-13",
