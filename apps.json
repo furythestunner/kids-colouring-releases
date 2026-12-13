@@ -14,6 +14,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.8.1",
+          "buildVersion": "32",
+          "date": "2026-12-13",
+          "localizedDescription": "Ceruza: sima vonal, másodszorra áthúzva már majdnem teljes szín.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-32/Szinezo-0.8.1-32.ipa",
+          "size": 2075720,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.8.0",
           "buildVersion": "30",
           "date": "2026-12-13",
