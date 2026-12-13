@@ -14,6 +14,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.4.1",
+          "buildVersion": "12",
+          "date": "2026-12-13",
+          "localizedDescription": "Eraser removes stickers. Bin button clears the page; undo brings it back.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.4.1-12/Szinezo-0.4.1-12.ipa",
+          "size": 847049,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.4.0",
           "buildVersion": "11",
           "date": "2026-12-13",
