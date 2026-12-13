@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "48",
+          "date": "2026-12-13",
+          "localizedDescription": "Főoldal mappákban, kis címmel; a mappa megnyitja az összes rajzát. Pixel játék: két ujjal nagyítás és mozgatás. A pixel lista halványan mutatja a kész kép színeit.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-48/Szinezo-0.8.1-48.ipa",
+          "size": 2232704,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "39",
           "date": "2026-12-13",
           "localizedDescription": "A Kész gomb után a rajz bezárul. A főoldal csoportokban: egyszerű rajzok, mesehősök, pixel, kész rajzok. 8 új árnyalt pixel állat (5, 8 és 12 szín), alakra szabott ráccsal.",
@@ -92,15 +101,6 @@
           "localizedDescription": "Pinch zoom with two fingers, zoom-out button. Eraser removes stickers, bin clears the page.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.4.2-17/Szinezo-0.4.2-17.ipa",
           "size": 853341,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.1",
-          "buildVersion": "12",
-          "date": "2026-12-13",
-          "localizedDescription": "Eraser removes stickers. Bin button clears the page; undo brings it back.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.4.1-12/Szinezo-0.4.1-12.ipa",
-          "size": 847049,
           "minOSVersion": "17.0"
         }
       ],
