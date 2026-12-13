@@ -14,6 +14,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.5.0",
+          "buildVersion": "23",
+          "date": "2026-12-13",
+          "localizedDescription": "Pontösszekötő, feliratok a gombok alatt, rajzok törlése a galériában, verziójelző a szülői részben.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.5.0-23/Szinezo-0.5.0-23.ipa",
+          "size": 921814,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.4.2",
           "buildVersion": "17",
           "date": "2026-12-13",
