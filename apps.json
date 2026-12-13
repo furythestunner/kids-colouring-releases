@@ -12,7 +12,17 @@
       "iconURL": "https://raw.githubusercontent.com/furythestunner/kids-colouring-releases/main/icon.png",
       "tintColor": "#FF9800",
       "category": "entertainment",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "5",
+          "date": "2026-12-13",
+          "localizedDescription": "Free colouring: crayon, marker, pencil, glitter, rainbow, eraser, stickers, gallery.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.2.0-5/Szinezo-0.2.0-5.ipa",
+          "size": 756864,
+          "minOSVersion": "17.0"
+        }
+      ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
