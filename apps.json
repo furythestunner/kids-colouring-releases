@@ -14,6 +14,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.4.2",
+          "buildVersion": "17",
+          "date": "2026-12-13",
+          "localizedDescription": "Pinch zoom with two fingers, zoom-out button. Eraser removes stickers, bin clears the page.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.4.2-17/Szinezo-0.4.2-17.ipa",
+          "size": 853341,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.4.1",
           "buildVersion": "12",
           "date": "2026-12-13",
