@@ -1,0 +1,23 @@
+{
+  "name": "Szinezo",
+  "subtitle": "Family colouring app",
+  "iconURL": "https://raw.githubusercontent.com/furythestunner/kids-colouring-releases/main/icon.png",
+  "tintColor": "#FF9800",
+  "apps": [
+    {
+      "name": "Szinezo",
+      "bundleIdentifier": "hu.family.colouring",
+      "developerName": "Family",
+      "localizedDescription": "Colouring app for kids: crayons, markers, glitter, rainbow pen and stickers.",
+      "iconURL": "https://raw.githubusercontent.com/furythestunner/kids-colouring-releases/main/icon.png",
+      "tintColor": "#FF9800",
+      "category": "entertainment",
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
