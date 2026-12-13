@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "50",
+          "date": "2026-12-13",
+          "localizedDescription": "Hang, zene, számok és betűk írása, számos színező, szókártya, nyomda, minta, tükör, rajzlap, kaparós kép, matricakönyv.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-50/Szinezo-0.8.1-50.ipa",
+          "size": 8297755,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "48",
           "date": "2026-12-13",
           "localizedDescription": "Főoldal mappákban, kis címmel; a mappa megnyitja az összes rajzát. Pixel játék: két ujjal nagyítás és mozgatás. A pixel lista halványan mutatja a kész kép színeit.",
@@ -92,15 +101,6 @@
           "localizedDescription": "Pontösszekötő, feliratok a gombok alatt, rajzok törlése a galériában, verziójelző a szülői részben.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.5.0-23/Szinezo-0.5.0-23.ipa",
           "size": 921814,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.2",
-          "buildVersion": "17",
-          "date": "2026-12-13",
-          "localizedDescription": "Pinch zoom with two fingers, zoom-out button. Eraser removes stickers, bin clears the page.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.4.2-17/Szinezo-0.4.2-17.ipa",
-          "size": 853341,
           "minOSVersion": "17.0"
         }
       ],
