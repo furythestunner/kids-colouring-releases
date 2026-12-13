@@ -14,6 +14,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.8.0",
+          "buildVersion": "30",
+          "date": "2026-12-13",
+          "localizedDescription": "Ceruza szemcsés, filc áttetsző, új Ecset fedő festékkel. Vastagság gomb, max 40 pont, az 1-es a kezdőpont.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.0-30/Szinezo-0.8.0-30.ipa",
+          "size": 2075853,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.7.0",
           "buildVersion": "29",
           "date": "2026-12-13",
