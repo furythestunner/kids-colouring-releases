@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "158",
+          "date": "2026-12-14",
+          "localizedDescription": "Number veil: done areas keep colour, veil follows number switches",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-158/Szinezo-0.8.1-158.ipa",
+          "size": 9099182,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "156",
           "date": "2026-12-14",
           "localizedDescription": "Release from GitHub Actions; branch builds smoke test only",
@@ -92,15 +101,6 @@
           "localizedDescription": "Nyomda: díszes füzér (szalag, matrica és társai felváltva). Szülői rész összeadás nélkül nyílik. Főoldal két mappában (Rajzolás, Feladatok), nyugodtabb beszéd hangszóró gombbal, vidámabb zene, vékonyabb kaparás, teljes képernyős pixel nagyítás, tanulás törlése.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-68/Szinezo-0.8.1-68.ipa",
           "size": 6929695,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "60",
-          "date": "2026-12-14",
-          "localizedDescription": "Tiny areas join their neighbours in assisted colouring; iPad feedback fixes (voice, learning reset, pixel zoom, music, two-level home).",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-60/Szinezo-0.8.1-60.ipa",
-          "size": 6938284,
           "minOSVersion": "17.0"
         }
       ],
