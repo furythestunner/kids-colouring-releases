@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "179",
+          "date": "2026-12-14",
+          "localizedDescription": "Build: parallel tour shards, cancel superseded main runs",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-179/Szinezo-0.8.1-179.ipa",
+          "size": 25790820,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "175",
           "date": "2026-12-14",
           "localizedDescription": "Choose the game first, then the picture",
@@ -92,15 +101,6 @@
           "localizedDescription": "Tükörrajz menü (Tükörrajz mappa: X2, X4, X6), eszközök zsákban (valódi eszközök), az O és a 0 az óramutató járásával megegyezően, a 8 jobb felülről indul, matricás könyv eltávolítva, játékválasztó példaképekkel, számos színező: csak a nyitott számozott terület fest, szülői összeadás, kaparós kép javítások.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-109/Szinezo-0.8.1-109.ipa",
           "size": 6975081,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "107",
-          "date": "2026-12-14",
-          "localizedDescription": "Tool pouch with real-looking tools, mirror drawing menu (X2, X4, X6), game picker cards with pictures, no sticker book, number lock in colour by number, parent sum back",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-107/Szinezo-0.8.1-107.ipa",
-          "size": 6974452,
           "minOSVersion": "17.0"
         }
       ],
