@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "109",
+          "date": "2026-12-14",
+          "localizedDescription": "Tükörrajz menü (Tükörrajz mappa: X2, X4, X6), eszközök zsákban (valódi eszközök), az O és a 0 az óramutató járásával megegyezően, a 8 jobb felülről indul, matricás könyv eltávolítva, játékválasztó példaképekkel, számos színező: csak a nyitott számozott terület fest, szülői összeadás, kaparós kép javítások.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-109/Szinezo-0.8.1-109.ipa",
+          "size": 6975081,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "107",
           "date": "2026-12-14",
           "localizedDescription": "Tool pouch with real-looking tools, mirror drawing menu (X2, X4, X6), game picker cards with pictures, no sticker book, number lock in colour by number, parent sum back",
@@ -92,15 +101,6 @@
           "localizedDescription": "Zöld pipa: kész a rajz, ünneplő állatos animáció. Új pixeljáték: alakzat = szín, 12 pixelkép. Új Részenként játék egyszerű lapokon: testrészenként ráközelít, a vonal követi a körvonalat.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-36/Szinezo-0.8.1-36.ipa",
           "size": 2204008,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "32",
-          "date": "2026-12-13",
-          "localizedDescription": "Ceruza: sima vonal, másodszorra áthúzva már majdnem teljes szín.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-32/Szinezo-0.8.1-32.ipa",
-          "size": 2075720,
           "minOSVersion": "17.0"
         }
       ],
