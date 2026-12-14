@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "156",
+          "date": "2026-12-14",
+          "localizedDescription": "Release from GitHub Actions; branch builds smoke test only",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-156/Szinezo-0.8.1-156.ipa",
+          "size": 9095272,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "152",
           "date": "2026-12-14",
           "localizedDescription": "Invisible fill barriers; speaker button turns grey when muted; colour by number greys out all but the open areas of the picked number; hair fills as one area",
@@ -92,15 +101,6 @@
           "localizedDescription": "Tiny areas join their neighbours in assisted colouring; iPad feedback fixes (voice, learning reset, pixel zoom, music, two-level home).",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-60/Szinezo-0.8.1-60.ipa",
           "size": 6938284,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "50",
-          "date": "2026-12-13",
-          "localizedDescription": "Hang, zene, számok és betűk írása, számos színező, szókártya, nyomda, minta, tükör, rajzlap, kaparós kép, matricakönyv.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-50/Szinezo-0.8.1-50.ipa",
-          "size": 8297755,
           "minOSVersion": "17.0"
         }
       ],
