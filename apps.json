@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "175",
+          "date": "2026-12-14",
+          "localizedDescription": "Choose the game first, then the picture",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-175/Szinezo-0.8.1-175.ipa",
+          "size": 25790957,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "167",
           "date": "2026-12-14",
           "localizedDescription": "Colour by number: number big unnamed areas (dress)",
@@ -92,15 +101,6 @@
           "localizedDescription": "Tool pouch with real-looking tools, mirror drawing menu (X2, X4, X6), game picker cards with pictures, no sticker book, number lock in colour by number, parent sum back",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-107/Szinezo-0.8.1-107.ipa",
           "size": 6974452,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "86",
-          "date": "2026-12-14",
-          "localizedDescription": "Mesehősök: Disney és Bluey mappák, a Disneyben Hercegnők és Jégvarázs. Számos színezés a szereplők valódi színeivel; kis részek is kapnak számot, a kész szám eltűnik az oszlopból. Kép átrajzolása pontokból.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-86/Szinezo-0.8.1-86.ipa",
-          "size": 6965695,
           "minOSVersion": "17.0"
         }
       ],
