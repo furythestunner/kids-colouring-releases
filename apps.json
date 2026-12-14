@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "133",
+          "date": "2026-12-14",
+          "localizedDescription": "Game picker fits the screen (two rows on portrait iPad); counting game and scratch game layout fixes; tool pouch frame; colour-by-number and mosaic/heart sheet updates",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-133/Szinezo-0.8.1-133.ipa",
+          "size": 8875917,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "109",
           "date": "2026-12-14",
           "localizedDescription": "Tükörrajz menü (Tükörrajz mappa: X2, X4, X6), eszközök zsákban (valódi eszközök), az O és a 0 az óramutató járásával megegyezően, a 8 jobb felülről indul, matricás könyv eltávolítva, játékválasztó példaképekkel, számos színező: csak a nyitott számozott terület fest, szülői összeadás, kaparós kép javítások.",
@@ -92,15 +101,6 @@
           "localizedDescription": "A Kész gomb után a rajz bezárul. A főoldal csoportokban: egyszerű rajzok, mesehősök, pixel, kész rajzok. 8 új árnyalt pixel állat (5, 8 és 12 szín), alakra szabott ráccsal.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-39/Szinezo-0.8.1-39.ipa",
           "size": 2223295,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "36",
-          "date": "2026-12-13",
-          "localizedDescription": "Zöld pipa: kész a rajz, ünneplő állatos animáció. Új pixeljáték: alakzat = szín, 12 pixelkép. Új Részenként játék egyszerű lapokon: testrészenként ráközelít, a vonal követi a körvonalat.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-36/Szinezo-0.8.1-36.ipa",
-          "size": 2204008,
           "minOSVersion": "17.0"
         }
       ],
