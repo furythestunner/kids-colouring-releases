@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "142",
+          "date": "2026-12-14",
+          "localizedDescription": "Tool pouch: dashed strip under tools removed; speaker button mutes music, effects and voice; new songs; sheet quality fixes",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-142/Szinezo-0.8.1-142.ipa",
+          "size": 9088901,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "133",
           "date": "2026-12-14",
           "localizedDescription": "Game picker fits the screen (two rows on portrait iPad); counting game and scratch game layout fixes; tool pouch frame; colour-by-number and mosaic/heart sheet updates",
@@ -92,15 +101,6 @@
           "localizedDescription": "Főoldal mappákban, kis címmel; a mappa megnyitja az összes rajzát. Pixel játék: két ujjal nagyítás és mozgatás. A pixel lista halványan mutatja a kész kép színeit.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-48/Szinezo-0.8.1-48.ipa",
           "size": 2232704,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "39",
-          "date": "2026-12-13",
-          "localizedDescription": "A Kész gomb után a rajz bezárul. A főoldal csoportokban: egyszerű rajzok, mesehősök, pixel, kész rajzok. 8 új árnyalt pixel állat (5, 8 és 12 szín), alakra szabott ráccsal.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-39/Szinezo-0.8.1-39.ipa",
-          "size": 2223295,
           "minOSVersion": "17.0"
         }
       ],
