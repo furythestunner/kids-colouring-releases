@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "167",
+          "date": "2026-12-14",
+          "localizedDescription": "Colour by number: number big unnamed areas (dress)",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-167/Szinezo-0.8.1-167.ipa",
+          "size": 25794294,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "163",
           "date": "2026-12-14",
           "localizedDescription": "Built-in art: Háziállatok and Vadállatok replace starter sheets",
@@ -92,15 +101,6 @@
           "localizedDescription": "Mesehősök: Disney és Bluey mappák, a Disneyben Hercegnők és Jégvarázs. Számos színezés a szereplők valódi színeivel; kis részek is kapnak számot, a kész szám eltűnik az oszlopból. Kép átrajzolása pontokból.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-86/Szinezo-0.8.1-86.ipa",
           "size": 6965695,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "84",
-          "date": "2026-12-14",
-          "localizedDescription": "Crayon and stamp brush without lag in big areas; back button top right; stamp brush next to stickers; kaleidoscope mirror (X4, X6) on blank paper.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-84/Szinezo-0.8.1-84.ipa",
-          "size": 6938988,
           "minOSVersion": "17.0"
         }
       ],
