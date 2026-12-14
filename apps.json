@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "163",
+          "date": "2026-12-14",
+          "localizedDescription": "Built-in art: Háziállatok and Vadállatok replace starter sheets",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-163/Szinezo-0.8.1-163.ipa",
+          "size": 25792689,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "158",
           "date": "2026-12-14",
           "localizedDescription": "Number veil: done areas keep colour, veil follows number switches",
@@ -92,15 +101,6 @@
           "localizedDescription": "Crayon and stamp brush without lag in big areas; back button top right; stamp brush next to stickers; kaleidoscope mirror (X4, X6) on blank paper.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-84/Szinezo-0.8.1-84.ipa",
           "size": 6938988,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "68",
-          "date": "2026-12-14",
-          "localizedDescription": "Nyomda: díszes füzér (szalag, matrica és társai felváltva). Szülői rész összeadás nélkül nyílik. Főoldal két mappában (Rajzolás, Feladatok), nyugodtabb beszéd hangszóró gombbal, vidámabb zene, vékonyabb kaparás, teljes képernyős pixel nagyítás, tanulás törlése.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-68/Szinezo-0.8.1-68.ipa",
-          "size": 6929695,
           "minOSVersion": "17.0"
         }
       ],
