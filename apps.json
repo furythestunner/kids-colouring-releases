@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "107",
+          "date": "2026-12-14",
+          "localizedDescription": "Tool pouch with real-looking tools, mirror drawing menu (X2, X4, X6), game picker cards with pictures, no sticker book, number lock in colour by number, parent sum back",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-107/Szinezo-0.8.1-107.ipa",
+          "size": 6974452,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "86",
           "date": "2026-12-14",
           "localizedDescription": "Mesehősök: Disney és Bluey mappák, a Disneyben Hercegnők és Jégvarázs. Számos színezés a szereplők valódi színeivel; kis részek is kapnak számot, a kész szám eltűnik az oszlopból. Kép átrajzolása pontokból.",
@@ -92,15 +101,6 @@
           "localizedDescription": "Ceruza: sima vonal, másodszorra áthúzva már majdnem teljes szín.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-32/Szinezo-0.8.1-32.ipa",
           "size": 2075720,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.0",
-          "buildVersion": "30",
-          "date": "2026-12-13",
-          "localizedDescription": "Ceruza szemcsés, filc áttetsző, új Ecset fedő festékkel. Vastagság gomb, max 40 pont, az 1-es a kezdőpont.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.0-30/Szinezo-0.8.0-30.ipa",
-          "size": 2075853,
           "minOSVersion": "17.0"
         }
       ],
