@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "68",
+          "date": "2026-12-14",
+          "localizedDescription": "Nyomda: díszes füzér (szalag, matrica és társai felváltva). Szülői rész összeadás nélkül nyílik. Főoldal két mappában (Rajzolás, Feladatok), nyugodtabb beszéd hangszóró gombbal, vidámabb zene, vékonyabb kaparás, teljes képernyős pixel nagyítás, tanulás törlése.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-68/Szinezo-0.8.1-68.ipa",
+          "size": 6929695,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "60",
           "date": "2026-12-14",
           "localizedDescription": "Tiny areas join their neighbours in assisted colouring; iPad feedback fixes (voice, learning reset, pixel zoom, music, two-level home).",
@@ -92,15 +101,6 @@
           "localizedDescription": "A téma kulcs megmarad újratelepítés után is.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.6.1-27/Szinezo-0.6.1-27.ipa",
           "size": 2064478,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.6.0",
-          "buildVersion": "25",
-          "date": "2026-12-13",
-          "localizedDescription": "Hangok: gombok, kitöltés, matrica, csillám, pontösszekötő dallam és fanfár. A szülői részben kikapcsolható.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.6.0-25/Szinezo-0.6.0-25.ipa",
-          "size": 2063257,
           "minOSVersion": "17.0"
         }
       ],
