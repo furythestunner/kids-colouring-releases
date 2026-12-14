@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "86",
+          "date": "2026-12-14",
+          "localizedDescription": "Mesehősök: Disney és Bluey mappák, a Disneyben Hercegnők és Jégvarázs. Számos színezés a szereplők valódi színeivel; kis részek is kapnak számot, a kész szám eltűnik az oszlopból. Kép átrajzolása pontokból.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-86/Szinezo-0.8.1-86.ipa",
+          "size": 6965695,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "84",
           "date": "2026-12-14",
           "localizedDescription": "Crayon and stamp brush without lag in big areas; back button top right; stamp brush next to stickers; kaleidoscope mirror (X4, X6) on blank paper.",
@@ -92,15 +101,6 @@
           "localizedDescription": "Ceruza szemcsés, filc áttetsző, új Ecset fedő festékkel. Vastagság gomb, max 40 pont, az 1-es a kezdőpont.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.0-30/Szinezo-0.8.0-30.ipa",
           "size": 2075853,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.7.0",
-          "buildVersion": "29",
-          "date": "2026-12-13",
-          "localizedDescription": "Vastagság gomb a rajzeszközök alatt. Pontösszekötő: legfeljebb 40 pont, az 1-es a kezdőpont. A téma kulcs megmarad újratelepítés után.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.7.0-29/Szinezo-0.7.0-29.ipa",
-          "size": 2074083,
           "minOSVersion": "17.0"
         }
       ],
