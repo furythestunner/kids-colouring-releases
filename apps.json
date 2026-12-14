@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "84",
+          "date": "2026-12-14",
+          "localizedDescription": "Crayon and stamp brush without lag in big areas; back button top right; stamp brush next to stickers; kaleidoscope mirror (X4, X6) on blank paper.",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-84/Szinezo-0.8.1-84.ipa",
+          "size": 6938988,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "68",
           "date": "2026-12-14",
           "localizedDescription": "Nyomda: díszes füzér (szalag, matrica és társai felváltva). Szülői rész összeadás nélkül nyílik. Főoldal két mappában (Rajzolás, Feladatok), nyugodtabb beszéd hangszóró gombbal, vidámabb zene, vékonyabb kaparás, teljes képernyős pixel nagyítás, tanulás törlése.",
@@ -92,15 +101,6 @@
           "localizedDescription": "Vastagság gomb a rajzeszközök alatt. Pontösszekötő: legfeljebb 40 pont, az 1-es a kezdőpont. A téma kulcs megmarad újratelepítés után.",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.7.0-29/Szinezo-0.7.0-29.ipa",
           "size": 2074083,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.6.1",
-          "buildVersion": "27",
-          "date": "2026-12-13",
-          "localizedDescription": "A téma kulcs megmarad újratelepítés után is.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.6.1-27/Szinezo-0.6.1-27.ipa",
-          "size": 2064478,
           "minOSVersion": "17.0"
         }
       ],
