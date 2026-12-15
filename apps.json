@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "185",
+          "date": "2026-12-15",
+          "localizedDescription": "Add Mennyi van? counting game",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-185/Szinezo-0.8.1-185.ipa",
+          "size": 25815896,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "179",
           "date": "2026-12-14",
           "localizedDescription": "Build: parallel tour shards, cancel superseded main runs",
@@ -92,15 +101,6 @@
           "localizedDescription": "Game picker fits the screen (two rows on portrait iPad); counting game and scratch game layout fixes; tool pouch frame; colour-by-number and mosaic/heart sheet updates",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-133/Szinezo-0.8.1-133.ipa",
           "size": 8875917,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "109",
-          "date": "2026-12-14",
-          "localizedDescription": "Tükörrajz menü (Tükörrajz mappa: X2, X4, X6), eszközök zsákban (valódi eszközök), az O és a 0 az óramutató járásával megegyezően, a 8 jobb felülről indul, matricás könyv eltávolítva, játékválasztó példaképekkel, számos színező: csak a nyitott számozott terület fest, szülői összeadás, kaparós kép javítások.",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-109/Szinezo-0.8.1-109.ipa",
-          "size": 6975081,
           "minOSVersion": "17.0"
         }
       ],
