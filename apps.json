@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "221",
+          "date": "2026-12-15",
+          "localizedDescription": "UI feedback: Ő/Ű font, Hang, balloons, trace screens, Back top-right, 1C game cards",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-221/Szinezo-0.8.1-221.ipa",
+          "size": 36530660,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "215",
           "date": "2026-12-15",
           "localizedDescription": "Eraser sound only while erasing",
@@ -92,15 +101,6 @@
           "localizedDescription": "Number veil: done areas keep colour, veil follows number switches",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-158/Szinezo-0.8.1-158.ipa",
           "size": 9099182,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "156",
-          "date": "2026-12-14",
-          "localizedDescription": "Release from GitHub Actions; branch builds smoke test only",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-156/Szinezo-0.8.1-156.ipa",
-          "size": 9095272,
           "minOSVersion": "17.0"
         }
       ],
