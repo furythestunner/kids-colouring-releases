@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "310",
+          "date": "2026-12-15",
+          "localizedDescription": "Colour picker: bigger, gradient, Szín pinned bottom-left",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-310/Szinezo-0.8.1-310.ipa",
+          "size": 50564643,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "295",
           "date": "2026-12-15",
           "localizedDescription": "Flood-fill gate for theme sheets; screenshot tour on main only; letter hunt tap fix",
@@ -92,15 +101,6 @@
           "localizedDescription": "Add Párosító matching game",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-242/Szinezo-0.8.1-242.ipa",
           "size": 36957692,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "221",
-          "date": "2026-12-15",
-          "localizedDescription": "UI feedback: Ő/Ű font, Hang, balloons, trace screens, Back top-right, 1C game cards",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-221/Szinezo-0.8.1-221.ipa",
-          "size": 36530660,
           "minOSVersion": "17.0"
         }
       ],
