@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "212",
+          "date": "2026-12-15",
+          "localizedDescription": "Restyle UI to Rajzfilm A (pastel sheets, Fredoka)",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-212/Szinezo-0.8.1-212.ipa",
+          "size": 36544223,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "206",
           "date": "2026-12-15",
           "localizedDescription": "Better background music and button sounds (Stable Audio)",
@@ -92,15 +101,6 @@
           "localizedDescription": "Invisible fill barriers; speaker button turns grey when muted; colour by number greys out all but the open areas of the picked number; hair fills as one area",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-152/Szinezo-0.8.1-152.ipa",
           "size": 9095272,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "142",
-          "date": "2026-12-14",
-          "localizedDescription": "Tool pouch: dashed strip under tools removed; speaker button mutes music, effects and voice; new songs; sheet quality fixes",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-142/Szinezo-0.8.1-142.ipa",
-          "size": 9088901,
           "minOSVersion": "17.0"
         }
       ],
