@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "281",
+          "date": "2026-12-15",
+          "localizedDescription": "UI group 4b: Pixel board panel",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-281/Szinezo-0.8.1-281.ipa",
+          "size": 37044266,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "271",
           "date": "2026-12-15",
           "localizedDescription": "UI group 5: gallery and celebration",
@@ -92,15 +101,6 @@
           "localizedDescription": "Restyle UI to Rajzfilm A (pastel sheets, Fredoka)",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-212/Szinezo-0.8.1-212.ipa",
           "size": 36544223,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "206",
-          "date": "2026-12-15",
-          "localizedDescription": "Better background music and button sounds (Stable Audio)",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-206/Szinezo-0.8.1-206.ipa",
-          "size": 36427327,
           "minOSVersion": "17.0"
         }
       ],
