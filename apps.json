@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "295",
+          "date": "2026-12-15",
+          "localizedDescription": "Flood-fill gate for theme sheets; screenshot tour on main only; letter hunt tap fix",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-295/Szinezo-0.8.1-295.ipa",
+          "size": 37046270,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "289",
           "date": "2026-12-15",
           "localizedDescription": "Folder covers: white background to the frame",
@@ -92,15 +101,6 @@
           "localizedDescription": "UI feedback: Ő/Ű font, Hang, balloons, trace screens, Back top-right, 1C game cards",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-221/Szinezo-0.8.1-221.ipa",
           "size": 36530660,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "215",
-          "date": "2026-12-15",
-          "localizedDescription": "Eraser sound only while erasing",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-215/Szinezo-0.8.1-215.ipa",
-          "size": 36530617,
           "minOSVersion": "17.0"
         }
       ],
