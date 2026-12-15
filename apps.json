@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "247",
+          "date": "2026-12-15",
+          "localizedDescription": "UI group 3: canvas popups and tool icons",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-247/Szinezo-0.8.1-247.ipa",
+          "size": 37006072,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "243",
           "date": "2026-12-15",
           "localizedDescription": "Build 243",
@@ -92,15 +101,6 @@
           "localizedDescription": "Choose the game first, then the picture",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-175/Szinezo-0.8.1-175.ipa",
           "size": 25790957,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "167",
-          "date": "2026-12-14",
-          "localizedDescription": "Colour by number: number big unnamed areas (dress)",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-167/Szinezo-0.8.1-167.ipa",
-          "size": 25794294,
           "minOSVersion": "17.0"
         }
       ],
