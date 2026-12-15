@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "263",
+          "date": "2026-12-15",
+          "localizedDescription": "Scratch picture: found at 75% scratched",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-263/Szinezo-0.8.1-263.ipa",
+          "size": 37015700,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "247",
           "date": "2026-12-15",
           "localizedDescription": "UI group 3: canvas popups and tool icons",
@@ -92,15 +101,6 @@
           "localizedDescription": "Build: parallel tour shards, cancel superseded main runs",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-179/Szinezo-0.8.1-179.ipa",
           "size": 25790820,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "175",
-          "date": "2026-12-14",
-          "localizedDescription": "Choose the game first, then the picture",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-175/Szinezo-0.8.1-175.ipa",
-          "size": 25790957,
           "minOSVersion": "17.0"
         }
       ],
