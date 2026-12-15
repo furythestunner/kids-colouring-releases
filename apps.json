@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "206",
+          "date": "2026-12-15",
+          "localizedDescription": "Better background music and button sounds (Stable Audio)",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-206/Szinezo-0.8.1-206.ipa",
+          "size": 36427327,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "185",
           "date": "2026-12-15",
           "localizedDescription": "Add Mennyi van? counting game",
@@ -92,15 +101,6 @@
           "localizedDescription": "Tool pouch: dashed strip under tools removed; speaker button mutes music, effects and voice; new songs; sheet quality fixes",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-142/Szinezo-0.8.1-142.ipa",
           "size": 9088901,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "133",
-          "date": "2026-12-14",
-          "localizedDescription": "Game picker fits the screen (two rows on portrait iPad); counting game and scratch game layout fixes; tool pouch frame; colour-by-number and mosaic/heart sheet updates",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-133/Szinezo-0.8.1-133.ipa",
-          "size": 8875917,
           "minOSVersion": "17.0"
         }
       ],
