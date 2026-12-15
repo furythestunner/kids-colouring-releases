@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "267",
+          "date": "2026-12-15",
+          "localizedDescription": "Home: drawing cards move up to the main menu",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-267/Szinezo-0.8.1-267.ipa",
+          "size": 37045032,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "263",
           "date": "2026-12-15",
           "localizedDescription": "Scratch picture: found at 75% scratched",
@@ -92,15 +101,6 @@
           "localizedDescription": "Add Mennyi van? counting game",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-185/Szinezo-0.8.1-185.ipa",
           "size": 25815896,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "179",
-          "date": "2026-12-14",
-          "localizedDescription": "Build: parallel tour shards, cancel superseded main runs",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-179/Szinezo-0.8.1-179.ipa",
-          "size": 25790820,
           "minOSVersion": "17.0"
         }
       ],
