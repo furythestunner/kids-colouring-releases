@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "271",
+          "date": "2026-12-15",
+          "localizedDescription": "UI group 5: gallery and celebration",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-271/Szinezo-0.8.1-271.ipa",
+          "size": 37044657,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "267",
           "date": "2026-12-15",
           "localizedDescription": "Home: drawing cards move up to the main menu",
@@ -92,15 +101,6 @@
           "localizedDescription": "Better background music and button sounds (Stable Audio)",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-206/Szinezo-0.8.1-206.ipa",
           "size": 36427327,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "185",
-          "date": "2026-12-15",
-          "localizedDescription": "Add Mennyi van? counting game",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-185/Szinezo-0.8.1-185.ipa",
-          "size": 25815896,
           "minOSVersion": "17.0"
         }
       ],
