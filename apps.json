@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "215",
+          "date": "2026-12-15",
+          "localizedDescription": "Eraser sound only while erasing",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-215/Szinezo-0.8.1-215.ipa",
+          "size": 36530617,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "212",
           "date": "2026-12-15",
           "localizedDescription": "Restyle UI to Rajzfilm A (pastel sheets, Fredoka)",
@@ -91,15 +100,6 @@
           "date": "2026-12-14",
           "localizedDescription": "Release from GitHub Actions; branch builds smoke test only",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-156/Szinezo-0.8.1-156.ipa",
-          "size": 9095272,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "152",
-          "date": "2026-12-14",
-          "localizedDescription": "Invisible fill barriers; speaker button turns grey when muted; colour by number greys out all but the open areas of the picked number; hair fills as one area",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-152/Szinezo-0.8.1-152.ipa",
           "size": 9095272,
           "minOSVersion": "17.0"
         }
