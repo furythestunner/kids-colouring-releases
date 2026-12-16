@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "346",
+          "date": "2026-12-16",
+          "localizedDescription": "Letter screen: no doubled buttons after next letter",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-346/Szinezo-0.8.1-346.ipa",
+          "size": 46173199,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "339",
           "date": "2026-12-16",
           "localizedDescription": "Redrawn object sheets: Gyümölcs, Otthon, Kert, Járművek",
@@ -92,15 +101,6 @@
           "localizedDescription": "Folder covers: white background to the frame",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-289/Szinezo-0.8.1-289.ipa",
           "size": 37045883,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "281",
-          "date": "2026-12-15",
-          "localizedDescription": "UI group 4b: Pixel board panel",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-281/Szinezo-0.8.1-281.ipa",
-          "size": 37044266,
           "minOSVersion": "17.0"
         }
       ],
