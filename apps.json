@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "333",
+          "date": "2026-12-16",
+          "localizedDescription": "Simple drawings: bright cartoon palette in colour by number",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-333/Szinezo-0.8.1-333.ipa",
+          "size": 50608095,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "331",
           "date": "2026-12-15",
           "localizedDescription": "Fix testParts: wait for the area map",
@@ -92,15 +101,6 @@
           "localizedDescription": "Scratch picture: found at 75% scratched",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-263/Szinezo-0.8.1-263.ipa",
           "size": 37015700,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "247",
-          "date": "2026-12-15",
-          "localizedDescription": "UI group 3: canvas popups and tool icons",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-247/Szinezo-0.8.1-247.ipa",
-          "size": 37006072,
           "minOSVersion": "17.0"
         }
       ],
