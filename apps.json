@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "337",
+          "date": "2026-12-16",
+          "localizedDescription": "Mesehősök: no Disney folder, themes one level up",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-337/Szinezo-0.8.1-337.ipa",
+          "size": 72328263,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "335",
           "date": "2026-12-16",
           "localizedDescription": "Built-in themes Gyümölcs és zöldség, Otthon, Kert",
@@ -92,15 +101,6 @@
           "localizedDescription": "UI group 5: gallery and celebration",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-271/Szinezo-0.8.1-271.ipa",
           "size": 37044657,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "267",
-          "date": "2026-12-15",
-          "localizedDescription": "Home: drawing cards move up to the main menu",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-267/Szinezo-0.8.1-267.ipa",
-          "size": 37045032,
           "minOSVersion": "17.0"
         }
       ],
