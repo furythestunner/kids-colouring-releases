@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "348",
+          "date": "2026-12-17",
+          "localizedDescription": "Redraw 62 built-in sheets",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-348/Szinezo-0.8.1-348.ipa",
+          "size": 49491981,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "346",
           "date": "2026-12-16",
           "localizedDescription": "Letter screen: no doubled buttons after next letter",
@@ -92,15 +101,6 @@
           "localizedDescription": "Flood-fill gate for theme sheets; screenshot tour on main only; letter hunt tap fix",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-295/Szinezo-0.8.1-295.ipa",
           "size": 37046270,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "289",
-          "date": "2026-12-15",
-          "localizedDescription": "Folder covers: white background to the frame",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-289/Szinezo-0.8.1-289.ipa",
-          "size": 37045883,
           "minOSVersion": "17.0"
         }
       ],
