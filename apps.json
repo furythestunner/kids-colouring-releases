@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "367",
+          "date": "2026-12-20",
+          "localizedDescription": "Fix crash on missing vector PDF and repair theme sync",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-367/Szinezo-0.8.1-367.ipa",
+          "size": 49556549,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "360",
           "date": "2026-12-20",
           "localizedDescription": "Fix testParts to use hazi-01-kutya (sheet-0)",
@@ -92,15 +101,6 @@
           "localizedDescription": "Faster same-colour join in the area map",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-328/Szinezo-0.8.1-328.ipa",
           "size": 50608282,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "310",
-          "date": "2026-12-15",
-          "localizedDescription": "Colour picker: bigger, gradient, Szín pinned bottom-left",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-310/Szinezo-0.8.1-310.ipa",
-          "size": 50564643,
           "minOSVersion": "17.0"
         }
       ],
