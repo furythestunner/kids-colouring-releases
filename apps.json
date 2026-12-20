@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "371",
+          "date": "2026-12-20",
+          "localizedDescription": "Fix Hungarian TTS (#128), LetterHunt tap reliability (#105), and sheet_colours eye override",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-371/Szinezo-0.8.1-371.ipa",
+          "size": 48325067,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "367",
           "date": "2026-12-20",
           "localizedDescription": "Fix crash on missing vector PDF and repair theme sync",
@@ -91,15 +100,6 @@
           "date": "2026-12-15",
           "localizedDescription": "Fix testParts: wait for the area map",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-331/Szinezo-0.8.1-331.ipa",
-          "size": 50608282,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "328",
-          "date": "2026-12-15",
-          "localizedDescription": "Faster same-colour join in the area map",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-328/Szinezo-0.8.1-328.ipa",
           "size": 50608282,
           "minOSVersion": "17.0"
         }
