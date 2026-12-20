@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "360",
+          "date": "2026-12-20",
+          "localizedDescription": "Fix testParts to use hazi-01-kutya (sheet-0)",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-360/Szinezo-0.8.1-360.ipa",
+          "size": 49553302,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "348",
           "date": "2026-12-17",
           "localizedDescription": "Redraw 62 built-in sheets",
@@ -92,15 +101,6 @@
           "localizedDescription": "Colour picker: bigger, gradient, Szín pinned bottom-left",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-310/Szinezo-0.8.1-310.ipa",
           "size": 50564643,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "295",
-          "date": "2026-12-15",
-          "localizedDescription": "Flood-fill gate for theme sheets; screenshot tour on main only; letter hunt tap fix",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-295/Szinezo-0.8.1-295.ipa",
-          "size": 37046270,
           "minOSVersion": "17.0"
         }
       ],
