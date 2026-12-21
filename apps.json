@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "383",
+          "date": "2026-12-21",
+          "localizedDescription": "Mascots: knitted-hat princess, blinking eyes, wave and dance scenes",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-383/Szinezo-0.8.1-383.ipa",
+          "size": 51011778,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "380",
           "date": "2026-12-21",
           "localizedDescription": "Animate rigged mascot puppets with 8 celebration scenes",
@@ -92,15 +101,6 @@
           "localizedDescription": "Redrawn object sheets: Gyümölcs, Otthon, Kert, Járművek",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-339/Szinezo-0.8.1-339.ipa",
           "size": 60595541,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "337",
-          "date": "2026-12-16",
-          "localizedDescription": "Mesehősök: no Disney folder, themes one level up",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-337/Szinezo-0.8.1-337.ipa",
-          "size": 72328263,
           "minOSVersion": "17.0"
         }
       ],
