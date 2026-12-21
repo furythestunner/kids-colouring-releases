@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "413",
+          "date": "2026-12-21",
+          "localizedDescription": "Mascot-style icons for the other tools, cleaner app icon",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-413/Szinezo-0.8.1-413.ipa",
+          "size": 53742642,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "411",
           "date": "2026-12-21",
           "localizedDescription": "Welcome screen: clean edges, no arm motion",
@@ -92,15 +101,6 @@
           "localizedDescription": "Add 6 detailed 12-colour pixel games",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-378/Szinezo-0.8.1-378.ipa",
           "size": 49236771,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "373",
-          "date": "2026-12-21",
-          "localizedDescription": "Replace 18 face-on-object built-in sheets and remove 3 slop sheets",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-373/Szinezo-0.8.1-373.ipa",
-          "size": 47935692,
           "minOSVersion": "17.0"
         }
       ],
