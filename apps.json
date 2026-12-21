@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "386",
+          "date": "2026-12-21",
+          "localizedDescription": "Mascots: stepping legs, swinging tail and braids",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-386/Szinezo-0.8.1-386.ipa",
+          "size": 51061018,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "383",
           "date": "2026-12-21",
           "localizedDescription": "Mascots: knitted-hat princess, blinking eyes, wave and dance scenes",
@@ -92,15 +101,6 @@
           "localizedDescription": "Letter screen: no doubled buttons after next letter",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-346/Szinezo-0.8.1-346.ipa",
           "size": 46173199,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "339",
-          "date": "2026-12-16",
-          "localizedDescription": "Redrawn object sheets: Gyümölcs, Otthon, Kert, Járművek",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-339/Szinezo-0.8.1-339.ipa",
-          "size": 60595541,
           "minOSVersion": "17.0"
         }
       ],
