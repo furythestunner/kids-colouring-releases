@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "404",
+          "date": "2026-12-21",
+          "localizedDescription": "Mascots: no cut lines when parts move",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-404/Szinezo-0.8.1-404.ipa",
+          "size": 53163580,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "403",
           "date": "2026-12-21",
           "localizedDescription": "Welcome screen: mascots greet, paint ring zooms into the home",
@@ -92,15 +101,6 @@
           "localizedDescription": "Fix crash on missing vector PDF and repair theme sync",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-367/Szinezo-0.8.1-367.ipa",
           "size": 49556549,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "360",
-          "date": "2026-12-20",
-          "localizedDescription": "Fix testParts to use hazi-01-kutya (sheet-0)",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-360/Szinezo-0.8.1-360.ipa",
-          "size": 49553302,
           "minOSVersion": "17.0"
         }
       ],
