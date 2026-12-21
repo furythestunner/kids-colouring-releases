@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "408",
+          "date": "2026-12-21",
+          "localizedDescription": "Welcome screen: mockup background, clean wave, zoom into the ring",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-408/Szinezo-0.8.1-408.ipa",
+          "size": 53371921,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "404",
           "date": "2026-12-21",
           "localizedDescription": "Mascots: no cut lines when parts move",
@@ -92,15 +101,6 @@
           "localizedDescription": "Fix Hungarian TTS (#128), LetterHunt tap reliability (#105), and sheet_colours eye override",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-371/Szinezo-0.8.1-371.ipa",
           "size": 48325067,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "367",
-          "date": "2026-12-20",
-          "localizedDescription": "Fix crash on missing vector PDF and repair theme sync",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-367/Szinezo-0.8.1-367.ipa",
-          "size": 49556549,
           "minOSVersion": "17.0"
         }
       ],
