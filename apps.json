@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "373",
+          "date": "2026-12-21",
+          "localizedDescription": "Replace 18 face-on-object built-in sheets and remove 3 slop sheets",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-373/Szinezo-0.8.1-373.ipa",
+          "size": 47935692,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "371",
           "date": "2026-12-20",
           "localizedDescription": "Fix Hungarian TTS (#128), LetterHunt tap reliability (#105), and sheet_colours eye override",
@@ -92,15 +101,6 @@
           "localizedDescription": "Simple drawings: bright cartoon palette in colour by number",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-333/Szinezo-0.8.1-333.ipa",
           "size": 50608095,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "331",
-          "date": "2026-12-15",
-          "localizedDescription": "Fix testParts: wait for the area map",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-331/Szinezo-0.8.1-331.ipa",
-          "size": 50608282,
           "minOSVersion": "17.0"
         }
       ],
