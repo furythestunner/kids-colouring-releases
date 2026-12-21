@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "399",
+          "date": "2026-12-21",
+          "localizedDescription": "Mascot-style tool icons and new app icon",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-399/Szinezo-0.8.1-399.ipa",
+          "size": 52873736,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "386",
           "date": "2026-12-21",
           "localizedDescription": "Mascots: stepping legs, swinging tail and braids",
@@ -92,15 +101,6 @@
           "localizedDescription": "Redraw 62 built-in sheets",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-348/Szinezo-0.8.1-348.ipa",
           "size": 49491981,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "346",
-          "date": "2026-12-16",
-          "localizedDescription": "Letter screen: no doubled buttons after next letter",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-346/Szinezo-0.8.1-346.ipa",
-          "size": 46173199,
           "minOSVersion": "17.0"
         }
       ],
