@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "473",
+          "date": "2026-12-22",
+          "localizedDescription": "Remove the small crown from the princess's hat",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-473/Szinezo-0.8.1-473.ipa",
+          "size": 65352258,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "469",
           "date": "2026-12-22",
           "localizedDescription": "Kabalák: seesaw and balloon sheets, new cat poses",
@@ -92,15 +101,6 @@
           "localizedDescription": "Kirakó: the 5 best sheets of each theme, in easy, medium and hard groups",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-441/Szinezo-0.8.1-441.ipa",
           "size": 57587065,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "438",
-          "date": "2026-12-22",
-          "localizedDescription": "Move the menu cards by holding and dragging",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-438/Szinezo-0.8.1-438.ipa",
-          "size": 57573168,
           "minOSVersion": "17.0"
         }
       ],
