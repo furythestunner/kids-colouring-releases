@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "441",
+          "date": "2026-12-22",
+          "localizedDescription": "Kirakó: the 5 best sheets of each theme, in easy, medium and hard groups",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-441/Szinezo-0.8.1-441.ipa",
+          "size": 57587065,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "438",
           "date": "2026-12-22",
           "localizedDescription": "Move the menu cards by holding and dragging",
@@ -92,15 +101,6 @@
           "localizedDescription": "Mascots: no cut lines when parts move",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-404/Szinezo-0.8.1-404.ipa",
           "size": 53163580,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "403",
-          "date": "2026-12-21",
-          "localizedDescription": "Welcome screen: mascots greet, paint ring zooms into the home",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-403/Szinezo-0.8.1-403.ipa",
-          "size": 52903660,
           "minOSVersion": "17.0"
         }
       ],
