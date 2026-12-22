@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "464",
+          "date": "2026-12-22",
+          "localizedDescription": "Add the balloon popping game (Lufipukkasztó)",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-464/Szinezo-0.8.1-464.ipa",
+          "size": 64663459,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "462",
           "date": "2026-12-22",
           "localizedDescription": "Colour mixing game (Színkeverő)",
@@ -92,15 +101,6 @@
           "localizedDescription": "Mascots: arms stay still, head cut without arm pieces",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-437/Szinezo-0.8.1-437.ipa",
           "size": 57558889,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "429",
-          "date": "2026-12-22",
-          "localizedDescription": "Outline on the Kirakó picture tiles",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-429/Szinezo-0.8.1-429.ipa",
-          "size": 57610800,
           "minOSVersion": "17.0"
         }
       ],
