@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "449",
+          "date": "2026-12-22",
+          "localizedDescription": "Dot games, numbers and zoom: app colours and a frame that stays",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-449/Szinezo-0.8.1-449.ipa",
+          "size": 58984932,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "445",
           "date": "2026-12-22",
           "localizedDescription": "Labirintus: step notes do not stay high; picture praise only after pictures",
@@ -92,15 +101,6 @@
           "localizedDescription": "Welcome screen: clean edges, no arm motion",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-411/Szinezo-0.8.1-411.ipa",
           "size": 53441904,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "408",
-          "date": "2026-12-21",
-          "localizedDescription": "Welcome screen: mockup background, clean wave, zoom into the ring",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-408/Szinezo-0.8.1-408.ipa",
-          "size": 53371921,
           "minOSVersion": "17.0"
         }
       ],
