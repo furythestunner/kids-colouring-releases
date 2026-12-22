@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "469",
+          "date": "2026-12-22",
+          "localizedDescription": "Kabalák: seesaw and balloon sheets, new cat poses",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-469/Szinezo-0.8.1-469.ipa",
+          "size": 65473205,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "464",
           "date": "2026-12-22",
           "localizedDescription": "Add the balloon popping game (Lufipukkasztó)",
@@ -92,15 +101,6 @@
           "localizedDescription": "Move the menu cards by holding and dragging",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-438/Szinezo-0.8.1-438.ipa",
           "size": 57573168,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "437",
-          "date": "2026-12-22",
-          "localizedDescription": "Mascots: arms stay still, head cut without arm pieces",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-437/Szinezo-0.8.1-437.ipa",
-          "size": 57558889,
           "minOSVersion": "17.0"
         }
       ],
