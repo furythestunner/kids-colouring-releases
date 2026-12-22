@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "438",
+          "date": "2026-12-22",
+          "localizedDescription": "Move the menu cards by holding and dragging",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-438/Szinezo-0.8.1-438.ipa",
+          "size": 57573168,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "437",
           "date": "2026-12-22",
           "localizedDescription": "Mascots: arms stay still, head cut without arm pieces",
@@ -92,15 +101,6 @@
           "localizedDescription": "Welcome screen: mascots greet, paint ring zooms into the home",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-403/Szinezo-0.8.1-403.ipa",
           "size": 52903660,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "399",
-          "date": "2026-12-21",
-          "localizedDescription": "Mascot-style tool icons and new app icon",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-399/Szinezo-0.8.1-399.ipa",
-          "size": 52873736,
           "minOSVersion": "17.0"
         }
       ],
