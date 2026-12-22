@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "437",
+          "date": "2026-12-22",
+          "localizedDescription": "Mascots: arms stay still, head cut without arm pieces",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-437/Szinezo-0.8.1-437.ipa",
+          "size": 57558889,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "429",
           "date": "2026-12-22",
           "localizedDescription": "Outline on the Kirakó picture tiles",
@@ -92,15 +101,6 @@
           "localizedDescription": "Mascot-style tool icons and new app icon",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-399/Szinezo-0.8.1-399.ipa",
           "size": 52873736,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "386",
-          "date": "2026-12-21",
-          "localizedDescription": "Mascots: stepping legs, swinging tail and braids",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-386/Szinezo-0.8.1-386.ipa",
-          "size": 51061018,
           "minOSVersion": "17.0"
         }
       ],
