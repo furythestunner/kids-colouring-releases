@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "417",
+          "date": "2026-12-22",
+          "localizedDescription": "Add the jigsaw game Kirakó",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-417/Szinezo-0.8.1-417.ipa",
+          "size": 53836862,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "413",
           "date": "2026-12-21",
           "localizedDescription": "Mascot-style icons for the other tools, cleaner app icon",
@@ -92,15 +101,6 @@
           "localizedDescription": "Animate rigged mascot puppets with 8 celebration scenes",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-380/Szinezo-0.8.1-380.ipa",
           "size": 50661663,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "378",
-          "date": "2026-12-21",
-          "localizedDescription": "Add 6 detailed 12-colour pixel games",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-378/Szinezo-0.8.1-378.ipa",
-          "size": 49236771,
           "minOSVersion": "17.0"
         }
       ],
