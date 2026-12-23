@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "524",
+          "date": "2026-12-23",
+          "localizedDescription": "Aquarium game: her own coloured sea animals swim",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-524/Szinezo-0.8.1-524.ipa",
+          "size": 67169796,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "517",
           "date": "2026-12-23",
           "localizedDescription": "Grown-up puzzle: small picture in the corner, tray that opens over the screen",
@@ -92,15 +101,6 @@
           "localizedDescription": "Kirakó for grown-ups: 48, 108 or 192 pieces",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-487/Szinezo-0.8.1-487.ipa",
           "size": 65506530,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "482",
-          "date": "2026-12-22",
-          "localizedDescription": "Main menu: no step at the tab corner, older drawings on the Folytasd card",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-482/Szinezo-0.8.1-482.ipa",
-          "size": 65410900,
           "minOSVersion": "17.0"
         }
       ],
