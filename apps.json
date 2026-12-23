@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "495",
+          "date": "2026-12-23",
+          "localizedDescription": "Grown-up puzzle: no pale picture, inner pieces snap only beside a placed neighbour",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-495/Szinezo-0.8.1-495.ipa",
+          "size": 65526622,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "490",
           "date": "2026-12-22",
           "localizedDescription": "Kész rajzok only holds finished drawings, the rest goes to a bin",
@@ -92,15 +101,6 @@
           "localizedDescription": "Add the pattern game (Mi jön ezután?)",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-459/Szinezo-0.8.1-459.ipa",
           "size": 63906365,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "455",
-          "date": "2026-12-22",
-          "localizedDescription": "Letter hunt: taps no longer name the letter, the bubble does",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-455/Szinezo-0.8.1-455.ipa",
-          "size": 63753150,
           "minOSVersion": "17.0"
         }
       ],
