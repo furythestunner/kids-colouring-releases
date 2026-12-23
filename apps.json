@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "510",
+          "date": "2026-12-23",
+          "localizedDescription": "Whole app check: no lost lines, safer saving, layout fixes",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-510/Szinezo-0.8.1-510.ipa",
+          "size": 66487809,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "507",
           "date": "2026-12-23",
           "localizedDescription": "Add the sticker scene \"Matricás jelenet\"",
@@ -92,15 +101,6 @@
           "localizedDescription": "Remove the small crown from the princess's hat",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-473/Szinezo-0.8.1-473.ipa",
           "size": 65352258,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "469",
-          "date": "2026-12-22",
-          "localizedDescription": "Kabalák: seesaw and balloon sheets, new cat poses",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-469/Szinezo-0.8.1-469.ipa",
-          "size": 65473205,
           "minOSVersion": "17.0"
         }
       ],
