@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "539",
+          "date": "2026-12-23",
+          "localizedDescription": "Repair the drawing mistakes on 24 built-in sheets",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-539/Szinezo-0.8.1-539.ipa",
+          "size": 66562326,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "536",
           "date": "2026-12-23",
           "localizedDescription": "Rajzvasút: draw a line and a train goes along it",
@@ -92,15 +101,6 @@
           "localizedDescription": "Picture story \"Mese\" with the two mascots",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-499/Szinezo-0.8.1-499.ipa",
           "size": 65723766,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "495",
-          "date": "2026-12-23",
-          "localizedDescription": "Grown-up puzzle: no pale picture, inner pieces snap only beside a placed neighbour",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-495/Szinezo-0.8.1-495.ipa",
-          "size": 65526622,
           "minOSVersion": "17.0"
         }
       ],
