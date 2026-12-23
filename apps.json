@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "507",
+          "date": "2026-12-23",
+          "localizedDescription": "Add the sticker scene \"Matricás jelenet\"",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-507/Szinezo-0.8.1-507.ipa",
+          "size": 66473689,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "504",
           "date": "2026-12-23",
           "localizedDescription": "Main menu: the top of a fourth row of cards shows",
@@ -92,15 +101,6 @@
           "localizedDescription": "Kabalák: seesaw and balloon sheets, new cat poses",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-469/Szinezo-0.8.1-469.ipa",
           "size": 65473205,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "464",
-          "date": "2026-12-22",
-          "localizedDescription": "Add the balloon popping game (Lufipukkasztó)",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-464/Szinezo-0.8.1-464.ipa",
-          "size": 64663459,
           "minOSVersion": "17.0"
         }
       ],
