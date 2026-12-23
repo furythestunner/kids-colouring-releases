@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "514",
+          "date": "2026-12-23",
+          "localizedDescription": "Colour by number: no white to fill in, darker grey around",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-514/Szinezo-0.8.1-514.ipa",
+          "size": 66576900,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "510",
           "date": "2026-12-23",
           "localizedDescription": "Whole app check: no lost lines, safer saving, layout fixes",
@@ -92,15 +101,6 @@
           "localizedDescription": "Keep the whites of the eyes white, stop colours running over",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-476/Szinezo-0.8.1-476.ipa",
           "size": 65406980,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "473",
-          "date": "2026-12-22",
-          "localizedDescription": "Remove the small crown from the princess's hat",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-473/Szinezo-0.8.1-473.ipa",
-          "size": 65352258,
           "minOSVersion": "17.0"
         }
       ],
