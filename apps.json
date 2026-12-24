@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "582",
+          "date": "2026-12-24",
+          "localizedDescription": "Aquarium: drag an animal onto the bin to remove it",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-582/Szinezo-0.8.1-582.ipa",
+          "size": 73885146,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "578",
           "date": "2026-12-24",
           "localizedDescription": "Firkalény: drag a creature onto the bin to remove it",
@@ -92,15 +101,6 @@
           "localizedDescription": "Clownfish sheet: remove the second tail fin",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-531/Szinezo-0.8.1-531.ipa",
           "size": 67425338,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "524",
-          "date": "2026-12-23",
-          "localizedDescription": "Aquarium game: her own coloured sea animals swim",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-524/Szinezo-0.8.1-524.ipa",
-          "size": 67169796,
           "minOSVersion": "17.0"
         }
       ],
