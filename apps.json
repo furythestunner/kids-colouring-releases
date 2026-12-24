@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "578",
+          "date": "2026-12-24",
+          "localizedDescription": "Firkalény: drag a creature onto the bin to remove it",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-578/Szinezo-0.8.1-578.ipa",
+          "size": 73841497,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "576",
           "date": "2026-12-24",
           "localizedDescription": "Look through every built-in sheet and repair drawings and colours",
@@ -92,15 +101,6 @@
           "localizedDescription": "Aquarium game: her own coloured sea animals swim",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-524/Szinezo-0.8.1-524.ipa",
           "size": 67169796,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "517",
-          "date": "2026-12-23",
-          "localizedDescription": "Grown-up puzzle: small picture in the corner, tray that opens over the screen",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-517/Szinezo-0.8.1-517.ipa",
-          "size": 66588800,
           "minOSVersion": "17.0"
         }
       ],
