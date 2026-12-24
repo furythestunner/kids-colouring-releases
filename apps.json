@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "576",
+          "date": "2026-12-24",
+          "localizedDescription": "Look through every built-in sheet and repair drawings and colours",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-576/Szinezo-0.8.1-576.ipa",
+          "size": 73833179,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "573",
           "date": "2026-12-24",
           "localizedDescription": "Picture gate: every new or changed picture must pass scripts and a recorded look",
@@ -92,15 +101,6 @@
           "localizedDescription": "Grown-up puzzle: small picture in the corner, tray that opens over the screen",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-517/Szinezo-0.8.1-517.ipa",
           "size": 66588800,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "514",
-          "date": "2026-12-23",
-          "localizedDescription": "Colour by number: no white to fill in, darker grey around",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-514/Szinezo-0.8.1-514.ipa",
-          "size": 66576900,
           "minOSVersion": "17.0"
         }
       ],
