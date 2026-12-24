@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "564",
+          "date": "2026-12-24",
+          "localizedDescription": "Rajzvasút: tracks of one colour join, animals ride along in new wagons",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-564/Szinezo-0.8.1-564.ipa",
+          "size": 66801215,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "556",
           "date": "2026-12-23",
           "localizedDescription": "Sticker scene: mascots, tree, house and flower always in the tray",
@@ -92,15 +101,6 @@
           "localizedDescription": "Add the sticker scene \"Matricás jelenet\"",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-507/Szinezo-0.8.1-507.ipa",
           "size": 66473689,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "504",
-          "date": "2026-12-23",
-          "localizedDescription": "Main menu: the top of a fourth row of cards shows",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-504/Szinezo-0.8.1-504.ipa",
-          "size": 65723807,
           "minOSVersion": "17.0"
         }
       ],
