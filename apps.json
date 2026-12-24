@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "570",
+          "date": "2026-12-24",
+          "localizedDescription": "Grown-up puzzle: corners work, 15 pictures of its own",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-570/Szinezo-0.8.1-570.ipa",
+          "size": 74045410,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "564",
           "date": "2026-12-24",
           "localizedDescription": "Rajzvasút: tracks of one colour join, animals ride along in new wagons",
@@ -92,15 +101,6 @@
           "localizedDescription": "Whole app check: no lost lines, safer saving, layout fixes",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-510/Szinezo-0.8.1-510.ipa",
           "size": 66487809,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "507",
-          "date": "2026-12-23",
-          "localizedDescription": "Add the sticker scene \"Matricás jelenet\"",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-507/Szinezo-0.8.1-507.ipa",
-          "size": 66473689,
           "minOSVersion": "17.0"
         }
       ],
