@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "593",
+          "date": "2026-12-25",
+          "localizedDescription": "New sounds for the drawing tools, the aquarium and the railway",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-593/Szinezo-0.8.1-593.ipa",
+          "size": 73980446,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "588",
           "date": "2026-12-24",
           "localizedDescription": "Audio book: the arrows work while it reads",
@@ -92,15 +101,6 @@
           "localizedDescription": "Sticker scene: mascots, tree, house and flower always in the tray",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-556/Szinezo-0.8.1-556.ipa",
           "size": 66763877,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "539",
-          "date": "2026-12-23",
-          "localizedDescription": "Repair the drawing mistakes on 24 built-in sheets",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-539/Szinezo-0.8.1-539.ipa",
-          "size": 66562326,
           "minOSVersion": "17.0"
         }
       ],
