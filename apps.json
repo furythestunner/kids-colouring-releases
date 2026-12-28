@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "610",
+          "date": "2026-12-28",
+          "localizedDescription": "Grown-up jigsaw: show only the 15 dedicated adult pictures (#241)",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-610/Szinezo-0.8.1-610.ipa",
+          "size": 78971444,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "608",
           "date": "2026-12-28",
           "localizedDescription": "Story A kis csillag: richer illustrations and 4-6 sentence bedtime story",
@@ -92,15 +101,6 @@
           "localizedDescription": "Aquarium: drag an animal onto the bin to remove it",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-582/Szinezo-0.8.1-582.ipa",
           "size": 73885146,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "578",
-          "date": "2026-12-24",
-          "localizedDescription": "Firkalény: drag a creature onto the bin to remove it",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-578/Szinezo-0.8.1-578.ipa",
-          "size": 73841497,
           "minOSVersion": "17.0"
         }
       ],
