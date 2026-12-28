@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "606",
+          "date": "2026-12-28",
+          "localizedDescription": "Sync voice packs first, reload per voice, and show status in Parent Area",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-606/Szinezo-0.8.1-606.ipa",
+          "size": 78978750,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "604",
           "date": "2026-12-28",
           "localizedDescription": "Sound pack v5, phonetic letters, and female/male voice packs (#232)",
@@ -92,15 +101,6 @@
           "localizedDescription": "Look through every built-in sheet and repair drawings and colours",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-576/Szinezo-0.8.1-576.ipa",
           "size": 73833179,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "573",
-          "date": "2026-12-24",
-          "localizedDescription": "Picture gate: every new or changed picture must pass scripts and a recorded look",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-573/Szinezo-0.8.1-573.ipa",
-          "size": 74056923,
           "minOSVersion": "17.0"
         }
       ],
