@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "612",
+          "date": "2026-12-28",
+          "localizedDescription": "Picture stories: richer texts, voices and scenery for the other eight books",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-612/Szinezo-0.8.1-612.ipa",
+          "size": 79006298,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "610",
           "date": "2026-12-28",
           "localizedDescription": "Grown-up jigsaw: show only the 15 dedicated adult pictures (#241)",
@@ -92,15 +101,6 @@
           "localizedDescription": "Books that read themselves aloud, on a new Mesék tab",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-585/Szinezo-0.8.1-585.ipa",
           "size": 73949359,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "582",
-          "date": "2026-12-24",
-          "localizedDescription": "Aquarium: drag an animal onto the bin to remove it",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-582/Szinezo-0.8.1-582.ipa",
-          "size": 73885146,
           "minOSVersion": "17.0"
         }
       ],
