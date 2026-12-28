@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "608",
+          "date": "2026-12-28",
+          "localizedDescription": "Story A kis csillag: richer illustrations and 4-6 sentence bedtime story",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-608/Szinezo-0.8.1-608.ipa",
+          "size": 78988610,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "606",
           "date": "2026-12-28",
           "localizedDescription": "Sync voice packs first, reload per voice, and show status in Parent Area",
@@ -92,15 +101,6 @@
           "localizedDescription": "Firkalény: drag a creature onto the bin to remove it",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-578/Szinezo-0.8.1-578.ipa",
           "size": 73841497,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "576",
-          "date": "2026-12-24",
-          "localizedDescription": "Look through every built-in sheet and repair drawings and colours",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-576/Szinezo-0.8.1-576.ipa",
-          "size": 73833179,
           "minOSVersion": "17.0"
         }
       ],
