@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "623",
+          "date": "2026-12-29",
+          "localizedDescription": "New background music, and every song only once",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-623/Szinezo-0.8.1-623.ipa",
+          "size": 85241225,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "620",
           "date": "2026-12-29",
           "localizedDescription": "Mascot moves: cleaner in-between pictures",
@@ -92,15 +101,6 @@
           "localizedDescription": "Sound pack v5, phonetic letters, and female/male voice packs (#232)",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-604/Szinezo-0.8.1-604.ipa",
           "size": 78967672,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "600",
-          "date": "2026-12-26",
-          "localizedDescription": "Stories and praise in a storyteller voice",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-600/Szinezo-0.8.1-600.ipa",
-          "size": 78948685,
           "minOSVersion": "17.0"
         }
       ],
