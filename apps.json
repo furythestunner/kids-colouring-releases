@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "650",
+          "date": "2026-12-29",
+          "localizedDescription": "Lufipukkasztó: two faster speeds and balloons that are never asked for",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-650/Szinezo-0.8.1-650.ipa",
+          "size": 94950660,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "635",
           "date": "2026-12-29",
           "localizedDescription": "Main menu: a button turns the music on and off",
@@ -92,15 +101,6 @@
           "localizedDescription": "Story A kis csillag: richer illustrations and 4-6 sentence bedtime story",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-608/Szinezo-0.8.1-608.ipa",
           "size": 78988610,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "606",
-          "date": "2026-12-28",
-          "localizedDescription": "Sync voice packs first, reload per voice, and show status in Parent Area",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-606/Szinezo-0.8.1-606.ipa",
-          "size": 78978750,
           "minOSVersion": "17.0"
         }
       ],
