@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "614",
+          "date": "2026-12-29",
+          "localizedDescription": "Dress-up game (Öltöztető): one girl, 22 garments, sun, rain and snow",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-614/Szinezo-0.8.1-614.ipa",
+          "size": 85216691,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "612",
           "date": "2026-12-28",
           "localizedDescription": "Picture stories: richer texts, voices and scenery for the other eight books",
@@ -92,15 +101,6 @@
           "localizedDescription": "Audio book: the arrows work while it reads",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-588/Szinezo-0.8.1-588.ipa",
           "size": 73950594,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "585",
-          "date": "2026-12-24",
-          "localizedDescription": "Books that read themselves aloud, on a new Mesék tab",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-585/Szinezo-0.8.1-585.ipa",
-          "size": 73949359,
           "minOSVersion": "17.0"
         }
       ],
