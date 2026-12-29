@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "674",
+          "date": "2026-12-29",
+          "localizedDescription": "Kaparós kép: room under the level caption, steadier test",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-674/Szinezo-0.8.1-674.ipa",
+          "size": 103267259,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "668",
           "date": "2026-12-29",
           "localizedDescription": "Kaparós kép and Kincskeresés are one game",
@@ -92,15 +101,6 @@
           "localizedDescription": "Main menu: a mascot dances in, jumps and waves when it opens",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-618/Szinezo-0.8.1-618.ipa",
           "size": 90171578,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "616",
-          "date": "2026-12-29",
-          "localizedDescription": "Party: the mascots dance, turn around, jump and wave",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-616/Szinezo-0.8.1-616.ipa",
-          "size": 90157791,
           "minOSVersion": "17.0"
         }
       ],
