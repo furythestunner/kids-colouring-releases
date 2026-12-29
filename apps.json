@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "675",
+          "date": "2026-12-29",
+          "localizedDescription": "Music volume slider for the child",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-675/Szinezo-0.8.1-675.ipa",
+          "size": 103286094,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "674",
           "date": "2026-12-29",
           "localizedDescription": "Kaparós kép: room under the level caption, steadier test",
@@ -92,15 +101,6 @@
           "localizedDescription": "Mascot moves: cleaner in-between pictures",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-620/Szinezo-0.8.1-620.ipa",
           "size": 90201307,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "618",
-          "date": "2026-12-29",
-          "localizedDescription": "Main menu: a mascot dances in, jumps and waves when it opens",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-618/Szinezo-0.8.1-618.ipa",
-          "size": 90171578,
           "minOSVersion": "17.0"
         }
       ],
