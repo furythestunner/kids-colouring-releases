@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "664",
+          "date": "2026-12-29",
+          "localizedDescription": "Smoother mascots: more pictures, no cuts between moves",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-664/Szinezo-0.8.1-664.ipa",
+          "size": 101347546,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "660",
           "date": "2026-12-29",
           "localizedDescription": "One clear level button in every game",
@@ -92,15 +101,6 @@
           "localizedDescription": "Dress-up game (Öltöztető): one girl, 22 garments, sun, rain and snow",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-614/Szinezo-0.8.1-614.ipa",
           "size": 85216691,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "612",
-          "date": "2026-12-28",
-          "localizedDescription": "Picture stories: richer texts, voices and scenery for the other eight books",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-612/Szinezo-0.8.1-612.ipa",
-          "size": 79006298,
           "minOSVersion": "17.0"
         }
       ],
