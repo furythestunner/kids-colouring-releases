@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "618",
+          "date": "2026-12-29",
+          "localizedDescription": "Main menu: a mascot dances in, jumps and waves when it opens",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-618/Szinezo-0.8.1-618.ipa",
+          "size": 90171578,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "616",
           "date": "2026-12-29",
           "localizedDescription": "Party: the mascots dance, turn around, jump and wave",
@@ -92,15 +101,6 @@
           "localizedDescription": "New sounds for the other games, the menu and the party",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-597/Szinezo-0.8.1-597.ipa",
           "size": 73989252,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "593",
-          "date": "2026-12-25",
-          "localizedDescription": "New sounds for the drawing tools, the aquarium and the railway",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-593/Szinezo-0.8.1-593.ipa",
-          "size": 73980446,
           "minOSVersion": "17.0"
         }
       ],
