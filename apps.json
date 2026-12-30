@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "692",
+          "date": "2026-12-30",
+          "localizedDescription": "Öltöztető: a háttér azonnal vált, csak húzásra öltözik, kuka, zoknik és pulcsik",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-692/Szinezo-0.8.1-692.ipa",
+          "size": 114989253,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "690",
           "date": "2026-12-30",
           "localizedDescription": "Öltöztető: hét frizura és hét hajszín",
@@ -92,15 +101,6 @@
           "localizedDescription": "Smoother mascots: more pictures, no cuts between moves",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-664/Szinezo-0.8.1-664.ipa",
           "size": 101347546,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "660",
-          "date": "2026-12-29",
-          "localizedDescription": "One clear level button in every game",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-660/Szinezo-0.8.1-660.ipa",
-          "size": 98155120,
           "minOSVersion": "17.0"
         }
       ],
