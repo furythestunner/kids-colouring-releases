@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "682",
+          "date": "2026-12-30",
+          "localizedDescription": "Öltöztető: nadrágok, pulóver, póló, hajpánt, nyakláncok, karkötő",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-682/Szinezo-0.8.1-682.ipa",
+          "size": 111423479,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "680",
           "date": "2026-12-30",
           "localizedDescription": "Öltöztető: kabát a nadrágra, teljes háttér, mentés, négy kislány",
@@ -92,15 +101,6 @@
           "localizedDescription": "Lufipukkasztó: two faster speeds and balloons that are never asked for",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-650/Szinezo-0.8.1-650.ipa",
           "size": 94950660,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "635",
-          "date": "2026-12-29",
-          "localizedDescription": "Main menu: a button turns the music on and off",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-635/Szinezo-0.8.1-635.ipa",
-          "size": 87053418,
           "minOSVersion": "17.0"
         }
       ],
