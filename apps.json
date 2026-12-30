@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "686",
+          "date": "2026-12-30",
+          "localizedDescription": "Öltöztető: 29 új darab, táskák, fogható tárgyak, nyolc csoport",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-686/Szinezo-0.8.1-686.ipa",
+          "size": 118324147,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "682",
           "date": "2026-12-30",
           "localizedDescription": "Öltöztető: nadrágok, pulóver, póló, hajpánt, nyakláncok, karkötő",
@@ -92,15 +101,6 @@
           "localizedDescription": "Színkeverő: két nehezebb szint (3 festék, árnyalatok)",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-655/Szinezo-0.8.1-655.ipa",
           "size": 94975402,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "650",
-          "date": "2026-12-29",
-          "localizedDescription": "Lufipukkasztó: two faster speeds and balloons that are never asked for",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-650/Szinezo-0.8.1-650.ipa",
-          "size": 94950660,
           "minOSVersion": "17.0"
         }
       ],
