@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "690",
+          "date": "2026-12-30",
+          "localizedDescription": "Öltöztető: hét frizura és hét hajszín",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-690/Szinezo-0.8.1-690.ipa",
+          "size": 112271041,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "686",
           "date": "2026-12-30",
           "localizedDescription": "Öltöztető: 29 új darab, táskák, fogható tárgyak, nyolc csoport",
@@ -92,15 +101,6 @@
           "localizedDescription": "One clear level button in every game",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-660/Szinezo-0.8.1-660.ipa",
           "size": 98155120,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "655",
-          "date": "2026-12-29",
-          "localizedDescription": "Színkeverő: két nehezebb szint (3 festék, árnyalatok)",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-655/Szinezo-0.8.1-655.ipa",
-          "size": 94975402,
           "minOSVersion": "17.0"
         }
       ],
