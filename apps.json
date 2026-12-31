@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "699",
+          "date": "2026-12-31",
+          "localizedDescription": "Hangfelismerő sound game and finished-sheet sounds",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-699/Szinezo-0.8.1-699.ipa",
+          "size": 116495530,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "696",
           "date": "2026-12-31",
           "localizedDescription": "Parent settings: two-column iPad layout with 4 categories",
@@ -92,15 +101,6 @@
           "localizedDescription": "Music volume slider for the child",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-675/Szinezo-0.8.1-675.ipa",
           "size": 103286094,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "674",
-          "date": "2026-12-29",
-          "localizedDescription": "Kaparós kép: room under the level caption, steadier test",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-674/Szinezo-0.8.1-674.ipa",
-          "size": 103267259,
           "minOSVersion": "17.0"
         }
       ],
