@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "696",
+          "date": "2026-12-31",
+          "localizedDescription": "Parent settings: two-column iPad layout with 4 categories",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-696/Szinezo-0.8.1-696.ipa",
+          "size": 115004267,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "694",
           "date": "2026-12-31",
           "localizedDescription": "Screen tests: fix scrollTo, rotation waits, and panel taps",
@@ -92,15 +101,6 @@
           "localizedDescription": "Kaparós kép: room under the level caption, steadier test",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-674/Szinezo-0.8.1-674.ipa",
           "size": 103267259,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "668",
-          "date": "2026-12-29",
-          "localizedDescription": "Kaparós kép and Kincskeresés are one game",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-668/Szinezo-0.8.1-668.ipa",
-          "size": 101353636,
           "minOSVersion": "17.0"
         }
       ],
