@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "701",
+          "date": "2026-12-31",
+          "localizedDescription": "Öltöztető: girls stand on the floor/ground",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-701/Szinezo-0.8.1-701.ipa",
+          "size": 116495238,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "699",
           "date": "2026-12-31",
           "localizedDescription": "Hangfelismerő sound game and finished-sheet sounds",
@@ -92,15 +101,6 @@
           "localizedDescription": "Keep the iPad awake while the app is open",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-677/Szinezo-0.8.1-677.ipa",
           "size": 103286622,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "675",
-          "date": "2026-12-29",
-          "localizedDescription": "Music volume slider for the child",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-675/Szinezo-0.8.1-675.ipa",
-          "size": 103286094,
           "minOSVersion": "17.0"
         }
       ],
