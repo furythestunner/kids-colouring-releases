@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "694",
+          "date": "2026-12-31",
+          "localizedDescription": "Screen tests: fix scrollTo, rotation waits, and panel taps",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-694/Szinezo-0.8.1-694.ipa",
+          "size": 114989253,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "692",
           "date": "2026-12-30",
           "localizedDescription": "Öltöztető: a háttér azonnal vált, csak húzásra öltözik, kuka, zoknik és pulcsik",
@@ -92,15 +101,6 @@
           "localizedDescription": "Kaparós kép and Kincskeresés are one game",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-668/Szinezo-0.8.1-668.ipa",
           "size": 101353636,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "664",
-          "date": "2026-12-29",
-          "localizedDescription": "Smoother mascots: more pictures, no cuts between moves",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-664/Szinezo-0.8.1-664.ipa",
-          "size": 101347546,
           "minOSVersion": "17.0"
         }
       ],
