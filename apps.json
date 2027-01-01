@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "707",
+          "date": "2027-01-01",
+          "localizedDescription": "Fix testMenuTabs to use closeParents() (#288)",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-707/Szinezo-0.8.1-707.ipa",
+          "size": 123205312,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "705",
           "date": "2026-12-31",
           "localizedDescription": "Öltöztető: add 4 pastel shorts",
@@ -92,15 +101,6 @@
           "localizedDescription": "Öltöztető: 29 új darab, táskák, fogható tárgyak, nyolc csoport",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-686/Szinezo-0.8.1-686.ipa",
           "size": 118324147,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "682",
-          "date": "2026-12-30",
-          "localizedDescription": "Öltöztető: nadrágok, pulóver, póló, hajpánt, nyakláncok, karkötő",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-682/Szinezo-0.8.1-682.ipa",
-          "size": 111423479,
           "minOSVersion": "17.0"
         }
       ],
