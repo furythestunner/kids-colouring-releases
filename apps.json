@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.8.1",
+          "buildVersion": "709",
+          "date": "2027-01-01",
+          "localizedDescription": "Öltöztető: szoknyák/rövidnadrágok derekának javítása és szivárványos rövidnadrág",
+          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-709/Szinezo-0.8.1-709.ipa",
+          "size": 123722487,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.1",
           "buildVersion": "707",
           "date": "2027-01-01",
           "localizedDescription": "Fix testMenuTabs to use closeParents() (#288)",
@@ -92,15 +101,6 @@
           "localizedDescription": "Öltöztető: hét frizura és hét hajszín",
           "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-690/Szinezo-0.8.1-690.ipa",
           "size": 112271041,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "686",
-          "date": "2026-12-30",
-          "localizedDescription": "Öltöztető: 29 új darab, táskák, fogható tárgyak, nyolc csoport",
-          "downloadURL": "https://github.com/furythestunner/kids-colouring-releases/releases/download/v0.8.1-686/Szinezo-0.8.1-686.ipa",
-          "size": 118324147,
           "minOSVersion": "17.0"
         }
       ],
